@@ -1,0 +1,14 @@
+#calculator {
+    border: 1px solid rgb(177, 175, 175);
+    width: 100%;
+    border-radius: 5px;
+}
+
+#display {
+    margin: 10px;
+    width: 97%;
+}
+
+.button {
+    align-items: center;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>New_Fun</title>
+</head>
+
+<body>
+    <main>
+        <button class="bag-button"
+            onclick="cartQuantity += 1;document.querySelector('#cart-Summary').innerText = `Your bag has ${cartQuantity} items`;  ">Add
+            To Bag</button>
+        <button class="wish-button"
+            onclick="cartQuantity -= 1;document.querySelector('#cart-Summary').innerText = `Your bag has ${cartQuantity} items`; ">Move
+            to Wishlist</button>
+        <button class="bag-button"
+            onclick="cartQuantity += 2;document.querySelector('#cart-Summary').innerText = `Your bag has ${cartQuantity} items`; ">Add
+            1+1 Sale Item</button>
+    </main>
+    <h1 id="cart-Summary"></h1>
+
+
+    <script>
+        let cartQuantity = 0;
+        document.querySelector('#cart-Summary').innerText = `Your bag has ${cartQuantity} items`; 
+    </script>
+</body>
+
+</html>
